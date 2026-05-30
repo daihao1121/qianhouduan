@@ -1,0 +1,1 @@
+import{i as a}from"./index-BAKyUZB8.js";async function i(s,t){return(await a.post("/api/auth/login",{username:s,password:t})).data}async function r(s,t){return(await a.post("/api/auth/register",{username:s,password:t})).data}export{i as l,r};
